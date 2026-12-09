@@ -1,0 +1,11 @@
+queue = ["Ravi", "Meena", "Karan"]
+print("Initial queue:", queue)
+queue.append("Asha")
+print("After Asha joins:", queue)
+queue.insert(0, "Divya")
+print("After Divya joins:", queue)
+served = queue.pop(0)
+print("Person served:", served)
+queue.remove("Meena")
+print("After Meena leaves:", queue)
+print("Still waiting:", queue)
